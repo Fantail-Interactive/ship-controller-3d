@@ -107,4 +107,4 @@ The plugin itself will live in `addons/` alongside a demo scene once implementat
 
 ## License
 
-[MIT](LICENSE) © 2026 Fantail Interactive
+[MIT](LICENSE)
